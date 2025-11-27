@@ -1,0 +1,9 @@
+*__pycache__/
+*/__pycache__/
+*.xlsx
+*.db
+!Documentación/Estructura_Drivers.xlsx
+!Documentación/Estructura_planos_drivers.xlsx
+*.rar
+*.zip
+*.pyc
